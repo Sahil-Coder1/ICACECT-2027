@@ -6,34 +6,50 @@ import etrainindia from "../assets/Sponsors/etrainindia.jpeg";
 import onebigbit from "../assets/Sponsors/onebigbit.jpeg";
 import sipher from "../assets/Sponsors/sipher.jpeg";
 import softpro from "../assets/Sponsors/softpro.jpeg";
+import ibm from "../assets/Sponsors/ibm.png"
+import precursor from "../assets/Sponsors/precursor.png"
 
 const sponsorsData = [
   {
     category: "Title Sponsor",
     accentColor: "bg-red-500",
     sponsors: [
-      { id: 3, logo: sipher, alt: "Sipher Web Academy" },
-      { id: 4, logo: etrainindia, alt: "EtrainIndia" },
+      { id: 1, logo: sipher, alt: "Sipher Web Academy" },
+      { id: 2, logo: etrainindia, alt: "EtrainIndia" },
+    ],
+  },
+  {
+    category: "Platinum Sponsor",
+    accentColor: "bg-orange-500",
+    sponsors: [
+      { id: 3, logo: ibm, alt: "IBM" },
     ],
   },
   {
     category: "Gold Sponsor",
     accentColor: "bg-amber-500",
     sponsors: [
-      { id: 1, logo: softpro, alt: "Softpro" },
-      { id: 2, logo: onebigbit, alt: "OneBigBit" },
+      { id: 4, logo: softpro, alt: "Softpro" },
+      { id: 5, logo: onebigbit, alt: "OneBigBit" },
 
     ],
   },
+  {
+     category: "Bronze Sponsor",
+    accentColor: "bg-amber-500",
+    sponsors: [
+      { id: 3, logo: precursor, alt: "Precursor" },
+    ]
+  }
 ];
 
-// Packages Configuration
+// Category Configuration
 const packages = [
-  { title: "Title Package", price: "₹ 100000" },
-  { title: "Platinum Package", price: "₹ 75000" },
-  { title: "Gold Package", price: "₹ 40000" },
-  { title: "Silver Package", price: "₹ 25000" },
-  { title: "Bronze Package", price: "₹ 10000" },
+  { title: "Title Category", price: "₹ 100000" },
+  { title: "Platinum Category", price: "₹ 75000" },
+  { title: "Gold Category", price: "₹ 40000" },
+  { title: "Silver Category", price: "₹ 25000" },
+  { title: "Bronze Category", price: "₹ 10000" },
   { title: "Well Wisher", price: "" },
 ];
 
@@ -122,7 +138,7 @@ function Sponsorships() {
       {/* Sponsorship Packages */}
       <div className="mb-14">
         <h2 className="text-2xl font-bold text-gray-800 mb-6 border-b pb-2">
-          Sponsorship Packages
+          Sponsorship Categories
         </h2>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
