@@ -31,6 +31,9 @@ import naseem from "../assets/Members/Co-Patrons/naseem.jpg";
 import mohammadFaisal from "../assets/Members/Co-Patrons/mohammadFaisal.jpg";
 import MohammadRihan from "../assets/Members/Co-Patrons/rihaan.jpeg";
 import anchitScaled from "../assets/Members/Co-Patrons/anchit-scaled.jpg";
+import raza from "../assets/Members/KeynoteSpeakers/raza.jpg";
+import ynsingh from "../assets/Members/KeynoteSpeakers/ynsingh.jpeg";
+import daniel from "../assets/Members/KeynoteSpeakers/Daniel.jpg";
 
 function MembersImages() {
   const members = {
@@ -238,6 +241,22 @@ function MembersImages() {
         designation: "Department of Civil Engineering, Faculty of Engineering and Technology,",
         institute: "Jamia Millia Islamia, New Delhi",
         image: Sharif,
+      },
+      {
+        name: "Dr. Haider Raza",
+        designation: "School of Computer Science and Electronic Engineering,",
+        institute: "University of Essex, Colchester Campus, UK",
+        image: raza,
+      },{
+        name: "Dr. Y N Singh",
+        designation: "Department of Computer Science and Engineering,",
+        institute: "Bharat Ratna Babasaheb Bhimrao Ambedkar Rajkiya Engineering College, Pratapgarh",
+        image: ynsingh,
+      },{
+        name: "Dr. -Ing. Daniel Hahn",
+        designation: "APS – European Centre for Mechatronics in Aachen,",
+        institute: "Germany",
+        image: daniel,
       },
     ],
   };
